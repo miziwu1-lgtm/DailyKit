@@ -6,7 +6,7 @@ Windows 本地小工具，可批量拆分 PDF、制作 XLSX 模板。下载后�
 
 | 下载 | 包含功能 |
 | --- | --- |
-| [日常工具箱](https://github.com/miziwu1-lgtm/DailyKit/releases/latest/download/DailyKit.exe) | 同时使用以下两个工具，支持添加本机程序和导出独立工具 |
+| [日常工具箱](https://github.com/miziwu1-lgtm/DailyKit/releases/latest/download/DailyKit.exe) | 同时使用以下两个工具，支持添加本机程序快捷入口 |
 | [PDF 拆图](https://github.com/miziwu1-lgtm/DailyKit/releases/latest/download/DailyKit-PDF.exe) | 按页输出 JPG 或 PNG，支持批量转换、拆分历史和分组复制 |
 | [XLSX 模板制作](https://github.com/miziwu1-lgtm/DailyKit/releases/latest/download/DailyKit-XLSX.exe) | 内置排班、暖场舞和 Demo 登记表，支持导入工作簿并设置填写规则 |
 
@@ -16,6 +16,7 @@ Windows 本地小工具，可批量拆分 PDF、制作 XLSX 模板。下载后�
 
 - **PDF 拆图**　拖入 PDF，选择图片格式、清晰度和保存目录。图片按文档名称分文件夹保存。重复拆分时可以保留旧内容。微信辅助勾选依赖客户端布局，请先核对勾选结果，再手动转发。
 - **制作表格**　先选择表名，点击「制作模板」，按该模板的要求填写并导出。使用「导入模板」可打开普通 .xlsx 文件，原有内容默认固定。选中单元格或区域，添加文字、数字、名单、日期或连续编号等规则。保存后可反复使用。公式区域受保护，模板需预留足够的行。
+- **分享下载地址**　在「检查更新」中点「复制 GitHub 地址」，即可分享[发布页](https://github.com/miziwu1-lgtm/DailyKit/releases)链接。即使暂时无法获取版本信息也能复制。从 v2.13.0 起，首页移除了程序导出功能，独立工具仍可从发布页下载。
 - **更新程序**　保存工作后点「更新并重启」。工具箱会核对更新签名、SHA-256、程序类型和版本，直接替换正在运行的 EXE 并重启，保留文件名和位置。点「稍后再说」可继续工作。请将 EXE 放在可写目录，验证失败时保留原程序，启动失败时尝试恢复旧版。
 
 从 v2.8.0 升级到后续版本时，正常情况下只需点一次「更新并重启」。从更早版本升级到 v2.8.0 时，旧程序仍可能要求确认「运行」。手动打开下载的文件或电脑有额外安全策略时也可能出现 Windows 提示。
