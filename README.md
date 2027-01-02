@@ -1,14 +1,14 @@
 # DailyKit · 日常工具箱
 
-Windows 本地小工具，可批量拆分 PDF、制作 XLSX 模板。下载后双击运行，无需安装。
+Windows 工具箱，支持批量拆分 PDF、制作 XLSX 模板、核对兼职考勤和使用 MIZITV。下载后双击运行。
 
 **[下载完整工具箱](https://github.com/miziwu1-lgtm/DailyKit/releases/latest/download/DailyKit.exe)**　·　[查看更新说明和全部文件](https://github.com/miziwu1-lgtm/DailyKit/releases/latest)
 
 | 下载 | 包含功能 |
 | --- | --- |
-| [日常工具箱](https://github.com/miziwu1-lgtm/DailyKit/releases/latest/download/DailyKit.exe) | 同时使用以下两个工具，支持添加本机程序快捷入口 |
+| [日常工具箱](https://github.com/miziwu1-lgtm/DailyKit/releases/latest/download/DailyKit.exe) | 包含 PDF 拆图、XLSX 模板制作和 MIZITV，支持添加本机程序快捷入口 |
 | [PDF 拆图](https://github.com/miziwu1-lgtm/DailyKit/releases/latest/download/DailyKit-PDF.exe) | 按页输出 JPG 或 PNG，支持批量转换、拆分历史和分组复制 |
-| [XLSX 模板制作](https://github.com/miziwu1-lgtm/DailyKit/releases/latest/download/DailyKit-XLSX.exe) | 内置排班、暖场舞和 Demo 登记表，支持导入工作簿并设置填写规则 |
+| [XLSX 模板制作](https://github.com/miziwu1-lgtm/DailyKit/releases/latest/download/DailyKit-XLSX.exe) | 含排班、暖场舞、Demo 登记表和兼职考勤，支持导入工作簿并设置填写规则 |
 
 适用于 64 位 Windows 10 / 11，需 .NET Framework 4.8。只需下载所需的 EXE。仓库用于发布程序和说明，GitHub 自动生成的 Source code 压缩包仅含仓库文档。
 
@@ -16,6 +16,9 @@ Windows 本地小工具，可批量拆分 PDF、制作 XLSX 模板。下载后�
 
 - **PDF 拆图**　拖入 PDF，选择图片格式、清晰度和保存目录。图片按文档名称分文件夹保存。重复拆分时可以保留旧内容。微信辅助勾选依赖客户端布局，请先核对勾选结果，再手动转发。
 - **制作表格**　先选择表名，点击「制作模板」，按该模板的要求填写并导出。使用「导入模板」可打开普通 .xlsx 文件，原有内容默认固定。选中单元格或区域，添加文字、数字、名单、日期或连续编号等规则。保存后可反复使用。公式区域受保护，模板需预留足够的行。
+- **兼职考勤**　先选择自己的上月 XLSX 模板，再添加照片。首次选用的工作簿会在本机加密保存，可随时更换。文字识别依赖本机的识别组件，导出前请逐行核对。
+- **MIZITV**　从工具箱首页进入，可搜索、选集、切换线路、调节倍速和断点续播。已内置 Node.js，播放需要联网和安装在本机的 Edge 或 Chrome。目录与片源由第三方提供，可用性随网络和服务状态而变化。请只观看有权访问的内容。
+- **整理文件**　点「工作产物」查看拆图、表格、兼职考勤和截图。默认按用途分文件夹，表格和考勤按年月归档。点「工具目录」打开当前 EXE 所在文件夹。
 - **分享下载地址**　在「检查更新」中点「复制 GitHub 地址」，即可分享[发布页](https://github.com/miziwu1-lgtm/DailyKit/releases)链接。即使暂时无法获取版本信息也能复制。从 v2.13.0 起，首页移除了程序导出功能，独立工具仍可从发布页下载。
 - **更新程序**　保存工作后点「更新并重启」。工具箱会核对更新签名、SHA-256、程序类型和版本，直接替换正在运行的 EXE 并重启，保留文件名和位置。点「稍后再说」可继续工作。请将 EXE 放在可写目录，验证失败时保留原程序，启动失败时尝试恢复旧版。
 
@@ -35,6 +38,13 @@ Windows 本地小工具，可批量拆分 PDF、制作 XLSX 模板。下载后�
 
 ## 文件与隐私
 
+从 v3.0.0 起，大家使用同一套程序。员工名单、备注、自己的考勤表、模板和观看历史保存在各自的 Windows 账户中。旧版请使用「更新并重启」以便自动迁移资料。更新不会移动已有工作文件。
+
+默认的 `02_工作产物` 和 `03_测试与缓存_可直接清空` 在程序旁创建。将程序放在 `01_工具` 文件夹内时，这三个文件夹并列。退出程序后可以删除测试与缓存文件夹，下次按需重建。也可在首页点「清理缓存」，确认大小后清理。不要将工作文件放进缓存目录。
+
+打开 MIZITV 会联网获取第三方榜单、目录和海报。搜索词会发送至外部目录，播放会访问所选片源。观看进度与设置保留在本机，清理缓存不影响续播。
+
 PDF 和表格在本机处理。检查更新和下载时会访问 GitHub，开启镜像时也可能访问上述第三方服务。使用镜像时，第三方服务可见请求 IP 和公开文件地址。程序不会向镜像发送登录凭据、文档、模板或本机使用记录。导入的工作簿会保留本机副本，清空单元格不能保证清除隐藏页或历史数据。请仅使用可信文件。
 
 DailyKit 更新签名用于应用内校验。EXE 尚无 Windows Authenticode 代码签名。请核对下载来源，可在 PowerShell 中运行 `Get-FileHash .\DailyKit.exe -Algorithm SHA256`，与同一版本的 [SHA256SUMS.txt](https://github.com/miziwu1-lgtm/DailyKit/releases/latest/download/SHA256SUMS.txt) 对照。
+
